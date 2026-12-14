@@ -1,0 +1,4 @@
+# Backend stack (PostgreSQL + FastAPI). Frontend: `pnpm build` and serve dist/ from any static host.
+# Requires POSTGRES_PASSWORD and SATR_SECRET_KEY in your shell or an untracked .env.
+include:
+  - path: backend/docker-compose.yml

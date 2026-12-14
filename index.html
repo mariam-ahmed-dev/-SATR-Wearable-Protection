@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ar-EG" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/satr-emblem.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#073F40" />
+    <title>ساتر — حماية بذكاء | SATR</title>
+    <meta name="description" content="SATR — Egyptian-origin smart wearable protection technology. Protection Through Intelligence." />
+    <script>
+      try {
+        var q = new URLSearchParams(location.search).get('lang');
+        if (q === 'ar' || q === 'en') localStorage.setItem('satr-lang', q);
+        var l = localStorage.getItem('satr-lang') || 'ar';
+        document.documentElement.lang = l === 'ar' ? 'ar-EG' : 'en';
+        document.documentElement.dir = l === 'ar' ? 'rtl' : 'ltr';
+        var t = localStorage.getItem('satr-theme') || 'system';
+        var d = t === 'dark' || (t === 'system' && matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.classList.toggle('dark', d);
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
